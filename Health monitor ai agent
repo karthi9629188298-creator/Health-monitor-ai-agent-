@@ -1,0 +1,13 @@
+public class HealthData {
+    int age;
+    int heartRate;
+    int bloodPressure;
+    int bloodSugar;
+
+    public HealthData(int age, int heartRate, int bloodPressure, int bloodSugar) {
+        this.age = age;
+        this.heartRate = heartRate;
+        this.bloodPressure = bloodPressure;
+        this.bloodSugar = bloodSugar;
+    }
+}
